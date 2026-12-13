@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Конюхов Егор Дмитриевич</title>
+  <meta name="description" content="Связаться с юристом Егором Конюховым: телефон, email, мессенджеры. Запись на консультацию.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="burger" aria-label="Меню" id="burger"><span></span><span></span><span></span></button>
+  <div class="backdrop" id="backdrop"></div>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand__monogram">ЕК</div><div class="brand__name">Егор<br>Конюхов</div><div class="brand__status">Юрист</div></div>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="about.html" class="nav__link">О юристе</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="cases.html" class="nav__link">Практика</a>
+        <a href="publications.html" class="nav__link">Публикации</a>
+        <a href="research.html" class="nav__link nav__link--long">Научный интерес в правовом поле</a>
+        <a href="epoch-125.html" class="nav__link nav__link--special">Эпоха ст. 125</a>
+        <a href="testimonials.html" class="nav__link">Отзывы</a>
+        <a href="faq.html" class="nav__link">FAQ</a>
+        <a href="contacts.html" class="nav__link is-active">Контакты</a>
+      </nav>
+      <div class="sidebar__footer">
+        <a href="tel:+79991234567" class="sidebar__phone">+7 (999) 123-45-67</a>
+        <a href="contacts.html" class="btn-cta">Записаться</a>
+        <div class="sidebar__socials"><a href="#">Telegram</a><a href="#">WhatsApp</a></div>
+      </div>
+    </aside>
+    <main class="main main--scroll">
+      <header class="page-hero">
+        <span class="page-hero__eyebrow">Связаться</span>
+        <h1 class="page-hero__title">Контакты</h1>
+        <p class="page-hero__subtitle">Напишите или позвоните — отвечу в течение рабочего дня</p>
+        <div class="page-hero__divider"></div>
+      </header>
+      <section class="section">
+        <div class="contacts-grid">
+          <div class="contact-info">
+            <div class="contact-info__item">
+              <div class="contact-info__label">Телефон</div>
+              <div class="contact-info__value"><a href="tel:+79991234567">+7 (999) 123-45-67</a></div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__label">Email</div>
+              <div class="contact-info__value"><a href="mailto:info@example.ru">info@example.ru</a></div>
+              <div class="contact-info__sub">Для документов и официальных запросов</div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__label">Мессенджеры</div>
+              <div class="contact-info__value"><a href="#">Telegram</a> · <a href="#">WhatsApp</a></div>
+              <div class="contact-info__sub">Самый быстрый способ связи</div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__label">Офис</div>
+              <div class="contact-info__value">г. Южно-Сахалинск</div>
+              <div class="contact-info__sub">Адрес — по запросу. Приём по предварительной записи</div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__label">Реквизиты</div>
+              <div class="contact-info__sub">ИП / ООО · ИНН · ОГРН — по запросу для заключения договора</div>
+            </div>
+          </div>
+          <form class="contact-form" onsubmit="event.preventDefault(); this.innerHTML='<h3 class=\'contact-form__title\'>Спасибо!</h3><p class=\'contact-form__subtitle\'>Ваша заявка получена. Свяжусь с вами в течение рабочего дня.</p>';">
+            <h3 class="contact-form__title">Оставить заявку</h3>
+            <p class="contact-form__subtitle">Опишите ситуацию — отвечу в течение рабочего дня</p>
+            <div class="form-field"><label>Ваше имя</label><input type="text" required placeholder="Иван Иванович"></div>
+            <div class="form-field"><label>Телефон или email</label><input type="text" required placeholder="+7 (___) ___-__-__ или email"></div>
+            <div class="form-field"><label>Суть вопроса</label><textarea required placeholder="Кратко опишите ситуацию — 2-3 предложения"></textarea></div>
+            <button type="submit" class="btn btn--primary">Отправить</button>
+            <p class="contact-form__note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных в соответствии с <a href="privacy.html" style="color:var(--accent-4);text-decoration:underline;">политикой конфиденциальности</a>.</p>
+          </form>
+        </div>
+      </section>
+      <footer class="footer"><span>© Конюхов Егор Дмитриевич. Все права защищены.</span><span><a href="privacy.html">Политика конфиденциальности</a> · <a href="contacts.html">Контакты</a></span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
